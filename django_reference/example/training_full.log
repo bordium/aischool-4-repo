@@ -1,0 +1,138 @@
+nohup: ignoring input
+Training on: cuda
+
+Starting training for 20 epochs...
+Epoch [1/20], Step [100/391], Loss: 1.8651, Acc: 31.40%
+Epoch [1/20], Step [200/391], Loss: 1.5627, Acc: 36.77%
+Epoch [1/20], Step [300/391], Loss: 1.4599, Acc: 39.93%
+
+Epoch 1 - Test Accuracy: 55.27%
+
+Best model saved with accuracy: 55.27%
+Epoch [2/20], Step [100/391], Loss: 1.3279, Acc: 51.70%
+Epoch [2/20], Step [200/391], Loss: 1.2395, Acc: 53.43%
+Epoch [2/20], Step [300/391], Loss: 1.1943, Acc: 54.53%
+
+Epoch 2 - Test Accuracy: 60.75%
+
+Best model saved with accuracy: 60.75%
+Epoch [3/20], Step [100/391], Loss: 1.1604, Acc: 58.27%
+Epoch [3/20], Step [200/391], Loss: 1.1118, Acc: 59.20%
+Epoch [3/20], Step [300/391], Loss: 1.0947, Acc: 59.88%
+
+Epoch 3 - Test Accuracy: 64.35%
+
+Best model saved with accuracy: 64.35%
+Epoch [4/20], Step [100/391], Loss: 1.0485, Acc: 62.76%
+Epoch [4/20], Step [200/391], Loss: 1.0430, Acc: 62.88%
+Epoch [4/20], Step [300/391], Loss: 1.0195, Acc: 63.18%
+
+Epoch 4 - Test Accuracy: 69.45%
+
+Best model saved with accuracy: 69.45%
+Epoch [5/20], Step [100/391], Loss: 0.9935, Acc: 65.02%
+Epoch [5/20], Step [200/391], Loss: 0.9933, Acc: 64.89%
+Epoch [5/20], Step [300/391], Loss: 0.9690, Acc: 65.22%
+
+Epoch 5 - Test Accuracy: 66.05%
+
+Epoch [6/20], Step [100/391], Loss: 0.9440, Acc: 66.50%
+Epoch [6/20], Step [200/391], Loss: 0.9353, Acc: 66.74%
+Epoch [6/20], Step [300/391], Loss: 0.9268, Acc: 67.04%
+
+Epoch 6 - Test Accuracy: 74.03%
+
+Best model saved with accuracy: 74.03%
+Epoch [7/20], Step [100/391], Loss: 0.8872, Acc: 68.41%
+Epoch [7/20], Step [200/391], Loss: 0.9073, Acc: 68.30%
+Epoch [7/20], Step [300/391], Loss: 0.8929, Acc: 68.38%
+
+Epoch 7 - Test Accuracy: 74.94%
+
+Best model saved with accuracy: 74.94%
+Epoch [8/20], Step [100/391], Loss: 0.8144, Acc: 71.37%
+Epoch [8/20], Step [200/391], Loss: 0.8006, Acc: 71.59%
+Epoch [8/20], Step [300/391], Loss: 0.7892, Acc: 71.85%
+
+Epoch 8 - Test Accuracy: 76.83%
+
+Best model saved with accuracy: 76.83%
+Epoch [9/20], Step [100/391], Loss: 0.7730, Acc: 72.97%
+Epoch [9/20], Step [200/391], Loss: 0.7733, Acc: 72.79%
+Epoch [9/20], Step [300/391], Loss: 0.7777, Acc: 72.89%
+
+Epoch 9 - Test Accuracy: 77.46%
+
+Best model saved with accuracy: 77.46%
+Epoch [10/20], Step [100/391], Loss: 0.7618, Acc: 73.31%
+Epoch [10/20], Step [200/391], Loss: 0.7762, Acc: 73.13%
+Epoch [10/20], Step [300/391], Loss: 0.7729, Acc: 73.21%
+
+Epoch 10 - Test Accuracy: 77.44%
+
+Epoch [11/20], Step [100/391], Loss: 0.7769, Acc: 72.82%
+Epoch [11/20], Step [200/391], Loss: 0.7514, Acc: 73.42%
+Epoch [11/20], Step [300/391], Loss: 0.7562, Acc: 73.60%
+
+Epoch 11 - Test Accuracy: 77.46%
+
+Epoch [12/20], Step [100/391], Loss: 0.7557, Acc: 73.23%
+Epoch [12/20], Step [200/391], Loss: 0.7547, Acc: 73.40%
+Epoch [12/20], Step [300/391], Loss: 0.7578, Acc: 73.49%
+
+Epoch 12 - Test Accuracy: 77.72%
+
+Best model saved with accuracy: 77.72%
+Epoch [13/20], Step [100/391], Loss: 0.7439, Acc: 73.91%
+Epoch [13/20], Step [200/391], Loss: 0.7363, Acc: 74.15%
+Epoch [13/20], Step [300/391], Loss: 0.7408, Acc: 74.31%
+
+Epoch 13 - Test Accuracy: 78.40%
+
+Best model saved with accuracy: 78.40%
+Epoch [14/20], Step [100/391], Loss: 0.7258, Acc: 74.74%
+Epoch [14/20], Step [200/391], Loss: 0.7311, Acc: 74.47%
+Epoch [14/20], Step [300/391], Loss: 0.7454, Acc: 74.43%
+
+Epoch 14 - Test Accuracy: 78.29%
+
+Epoch [15/20], Step [100/391], Loss: 0.7356, Acc: 74.31%
+Epoch [15/20], Step [200/391], Loss: 0.7229, Acc: 74.64%
+Epoch [15/20], Step [300/391], Loss: 0.7337, Acc: 74.65%
+
+Epoch 15 - Test Accuracy: 78.21%
+
+Epoch [16/20], Step [100/391], Loss: 0.7124, Acc: 75.30%
+Epoch [16/20], Step [200/391], Loss: 0.7299, Acc: 74.97%
+Epoch [16/20], Step [300/391], Loss: 0.7366, Acc: 74.70%
+
+Epoch 16 - Test Accuracy: 78.34%
+
+Epoch [17/20], Step [100/391], Loss: 0.7134, Acc: 75.78%
+Epoch [17/20], Step [200/391], Loss: 0.7366, Acc: 74.91%
+Epoch [17/20], Step [300/391], Loss: 0.7188, Acc: 75.02%
+
+Epoch 17 - Test Accuracy: 78.35%
+
+Epoch [18/20], Step [100/391], Loss: 0.7299, Acc: 74.98%
+Epoch [18/20], Step [200/391], Loss: 0.7181, Acc: 75.06%
+Epoch [18/20], Step [300/391], Loss: 0.7229, Acc: 74.99%
+
+Epoch 18 - Test Accuracy: 78.35%
+
+Epoch [19/20], Step [100/391], Loss: 0.7229, Acc: 74.99%
+Epoch [19/20], Step [200/391], Loss: 0.7202, Acc: 74.88%
+Epoch [19/20], Step [300/391], Loss: 0.7217, Acc: 74.88%
+
+Epoch 19 - Test Accuracy: 78.31%
+
+Epoch [20/20], Step [100/391], Loss: 0.7300, Acc: 74.83%
+Epoch [20/20], Step [200/391], Loss: 0.7342, Acc: 74.78%
+Epoch [20/20], Step [300/391], Loss: 0.7272, Acc: 74.78%
+
+Epoch 20 - Test Accuracy: 78.43%
+
+Best model saved with accuracy: 78.43%
+
+Training completed! Best accuracy: 78.43%
+Model saved as: cifar10_cnn_best.pth

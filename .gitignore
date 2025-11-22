@@ -1,0 +1,6 @@
+lib64/
+lib/
+bin/
+pyvenv.cfg
+
+lib64
